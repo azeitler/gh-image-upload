@@ -1,0 +1,3 @@
+node_modules/
+.auth-state.json
+debug.js
